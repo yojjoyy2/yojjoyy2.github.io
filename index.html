@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>討海Game - 官方網站</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Noto Sans TC', sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+header p {
+    margin-top: 20px;
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.download-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #00c6ff;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #0072ff;
+    transform: scale(1.05);
+}
+
+section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.feature-box {
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.15);
+}
+
+.feature-box h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.screenshot-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.screenshot-container img {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(0,0,0,0.4);
+    margin-top: 60px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌊 討海Game</h1>
+    <p>潛入海洋世界，成為真正的討海霸主！</p>
+    <a href="https://apps.apple.com/tw/app/%E8%A8%8E%E6%B5%B7game/id6755046137" class="download-btn" target="_blank">
+        📱 立即下載
+    </a>
+</header>
+
+<section>
+    <h2 class="section-title">🎮 遊戲介紹</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        在神秘的海底世界中，各種海洋生物從泡泡中不斷冒出！
+        有些可以吃、有些不能碰，還有可能會攻擊你。
+        靠反應力與判斷力，挑戰最高分，成為海洋中的生存王者！
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">✨ 遊戲特色</h2>
+    <div class="features">
+        <div class="feature-box">
+            <h3>🐠 多種海洋生物</h3>
+            <p>不同生物帶來不同分數與挑戰，考驗你的判斷力。</p>
+        </div>
+        <div class="feature-box">
+            <h3>⚡ 刺激節奏</h3>
+            <p>泡泡速度逐漸加快，越玩越緊張刺激！</p>
+        </div>
+        <div class="feature-box">
+            <h3>📱 支援多裝置</h3>
+            <p>支援 iPhone、iPad、Mac 與 Apple Vision。</p>
+        </div>
+        <div class="feature-box">
+            <h3>🎯 輕鬆上手</h3>
+            <p>簡單操作，適合所有年齡層玩家。</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">📸 遊戲畫面</h2>
+    <div class="screenshot-container">
+        <!-- 將下面圖片替換成你的實際遊戲截圖 -->
+        <img src="screenshot1.jpg" alt="遊戲截圖1">
+        <img src="screenshot2.jpg" alt="遊戲截圖2">
+        <img src="screenshot3.jpg" alt="遊戲截圖3">
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">❓ 常見問題</h2>
+    <div style="max-width:800px; margin:auto;">
+        <p><strong>Q：遊戲是否免費？</strong><br>是的，遊戲可免費下載與遊玩。</p>
+        <br>
+        <p><strong>Q：需要網路嗎？</strong><br>主要玩法可離線進行，部分功能可能需要網路。</p>
+        <br>
+        <p><strong>Q：適合幾歲？</strong><br>適合 4 歲以上玩家。</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 討海Game. All Rights Reserved. <br>
+    Developer: Lin Sin Yi
+</footer>
+
+</body>
+</html>
